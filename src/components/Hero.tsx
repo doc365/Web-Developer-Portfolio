@@ -50,17 +50,32 @@ export function Hero() {
 
             <div className="flex space-x-4">
               <Button variant="ghost" size="icon" asChild>
-                <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+                <a 
+                  href="https://github.com/doc365" 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  aria-label="GitHub"
+                >
                   <Github size={20} />
                 </a>
               </Button>
+
               <Button variant="ghost" size="icon" asChild>
-                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+                <a 
+                  href="https://linkedin.com" 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  aria-label="LinkedIn"
+                >
                   <Linkedin size={20} />
                 </a>
               </Button>
+
               <Button variant="ghost" size="icon" asChild>
-                <a href="mailto:alex@example.com">
+                <a 
+                  href="mailto:alex@example.com" 
+                  aria-label="Email"
+                >
                   <Mail size={20} />
                 </a>
               </Button>

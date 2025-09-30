@@ -136,7 +136,8 @@
   }
 
   html, :host {
-    -webkit-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%; /* Safari, Chrome, Edge */
+    text-size-adjust: 100%;  /* Firefox */
     tab-size: 4;
     line-height: 1.5;
     font-family: var(--default-font-family, ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");
@@ -225,9 +226,10 @@
   }
 
   img, svg, video, canvas, audio, iframe, embed, object {
-    vertical-align: middle;
-    display: block;
-  }
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
 
   img, video {
     max-width: 100%;

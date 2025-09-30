@@ -7,7 +7,7 @@ export function Skills() {
       title: "Frontend",
       skills: [
         "React", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS3", 
-        "Tailwind CSS", "Redux", "Vue.js", "Sass"
+        "Tailwind CSS", "Redux"
       ]
     },
     {
@@ -64,12 +64,12 @@ export function Skills() {
             <CardContent className="p-6">
               <div className="flex items-center justify-center space-x-8">
                 <div className="text-center">
-                  <div className="text-2xl font-bold text-primary">5+</div>
+                  <div className="text-2xl font-bold text-primary">~1</div>
                   <div className="text-sm text-muted-foreground">Years Experience</div>
                 </div>
                 <div className="w-px h-12 bg-border"></div>
                 <div className="text-center">
-                  <div className="text-2xl font-bold text-primary">50+</div>
+                  <div className="text-2xl font-bold text-primary">5</div>
                   <div className="text-sm text-muted-foreground">Projects Completed</div>
                 </div>
                 <div className="w-px h-12 bg-border"></div>
